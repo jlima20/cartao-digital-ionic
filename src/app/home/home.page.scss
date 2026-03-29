@@ -25,3 +25,46 @@
 #container a {
   text-decoration: none;
 }
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+/* CARD */
+ion-card {
+  width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  background: linear-gradient(145deg, #1e1e1e, #2a2a2a);
+}
+
+/* FOTO */
+.foto {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* TEXTO */
+h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+p {
+  margin: 2px 0;
+  color: #aaa;
+}
+
+/* INFO */
+.info {
+  margin-top: 10px;
+  text-align: center;
+}
